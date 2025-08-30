@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mini Wiki</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🌐 Mini Wiki</h1>
+    <input type="text" id="pageTitle" placeholder="Page title..." />
+    <button onclick="loadPage()">Load</button>
+    <button onclick="savePage()">Save</button>
+  </header>
+
+  <main>
+    <textarea id="editor" placeholder="Write your wiki content in Markdown..."></textarea>
+    <div id="preview"></div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
